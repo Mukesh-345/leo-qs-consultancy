@@ -18,7 +18,8 @@ BEFORE PUBLISHING — PERSONALIZE THESE ITEMS
 2. Open script.js:
    - Replace 91XXXXXXXXXX with your WhatsApp number, digits only.
      Example format: 919876543210 (no +, spaces or hyphens).
-3. Replace the three sample portfolio panels with your real project images and descriptions.
+3. The portfolio cards use project previews from assets/portfolio/.
+   Update each image and its matching description in index.html when adding or replacing work.
    Only publish project material you have permission to share.
 4. Review all service descriptions to ensure they match the services your firm actually provides.
 
