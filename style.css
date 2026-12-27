@@ -37,3 +37,42 @@
 
 .project-art img{display:block;width:100%;height:100%;object-fit:cover}
 .project-art>span{position:absolute;top:16px;left:16px;padding:8px 10px;background:rgba(16,40,63,.9);color:#fff;font-size:9px;letter-spacing:1.4px}
+
+/* Dark technical grid theme */
+body{background-color:#0c2033;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;background-attachment:fixed;color:#e8eff4}
+.site-header{background:rgba(12,32,51,.97);border-bottom-color:rgba(255,255,255,.12)}
+.brand-logo{background:#fff;padding:4px 8px;border-radius:4px}
+.menu-toggle{color:#e8eff4}
+.nav{color:#d5e0e7}
+.nav .nav-cta{background:var(--orange);color:#172b3d}
+.nav .nav-cta:hover{color:#172b3d}
+.trust-strip{background:rgba(255,255,255,.045)}
+.trust-inner{color:#c3d0d9}
+.about,.founder-section,.contact{background:rgba(12,32,51,.72)}
+.section h2{color:#f1f5f7}
+.about-copy{color:#b6c5cf}
+.about-copy .lead{color:#e5edf2}
+.value-cards article{background:rgba(255,255,255,.035);border-color:rgba(255,255,255,.16)}
+.value-cards h3,.founder-copy h3,.founder-facts strong{color:#f1f5f7}
+.value-cards p,.founder-copy>p:not(.founder-role){color:#b6c5cf}
+.founder-facts{border-top-color:rgba(255,255,255,.16)}
+.founder-facts span{color:#b6c5cf}
+.services{background:rgba(16,40,63,.88)}
+.service-card{background:rgba(16,40,63,.58)}
+.service-card:hover{background:rgba(29,64,92,.88)}
+.project-section{background:rgba(255,255,255,.035)}
+.project-section .section-heading>p{color:#b6c5cf}
+.project-card{background:#10283f}
+.project-meta h3{color:#f1f5f7}
+.project-meta p,.portfolio-note{color:#b6c5cf}
+.cta-band{background:rgba(23,58,86,.88)}
+.contact-intro>p{color:#b6c5cf}
+.contact-detail a,.contact-detail span{color:#e5edf2}
+.enquiry-form{background:rgba(255,255,255,.07)}
+.enquiry-form label{color:#e5edf2}
+.footer{background:rgba(8,25,39,.94)}
+@media(max-width:800px){.nav{background:#10283f}.nav a{color:#e8eff4}}
+.hero{background:radial-gradient(ellipse at 78% 42%,rgba(229,163,75,.13),transparent 38%),linear-gradient(135deg,#0b1f31,#153955)}
+.hero:after{right:-3%;width:62%;opacity:.72}
+.hero-grid{border-color:rgba(229,163,75,.4);opacity:.8}
+@media(max-width:800px){.hero:after{right:-35%;opacity:.36}.hero-grid{opacity:.35}}
