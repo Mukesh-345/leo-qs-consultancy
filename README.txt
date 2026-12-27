@@ -41,7 +41,7 @@ or whether you meant a different city in Gujarat.
 
 LATEST CUSTOMIZATION
 - Business: LEO QS CONSULTANCY
-- Director: Mukesh Suthar
+- Director: Er.Mukesh Suthar
 - Qualification: B.Tech Civil Engineering
 - Experience: 4 years
 - Services: Architectural and structural drawings, BBS, quantity services,
